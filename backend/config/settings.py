@@ -58,8 +58,8 @@ DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql',
         'NAME': 'mydb',
-        'USER': 'qwe',
-        'PASSWORD': 'qwe',
+        'USER': 'admin',
+        'PASSWORD': '1234',
         'HOST': 'db',
         'PORT': '5432',
     }
